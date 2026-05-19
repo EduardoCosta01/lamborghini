@@ -11,7 +11,8 @@ export const styles = StyleSheet.create({
 
     cameraBox: {
         position: "relative",
-        width: 350,
+        width: "92%",
+        maxWidth: 400,
         height: "90%",
         overflow: "hidden",
         borderWidth: 2,
@@ -36,15 +37,15 @@ export const styles = StyleSheet.create({
         transform: [{ rotate: "90deg" }],
     },
 
-    BottonLeft: {
+    bottomLeft: {
         bottom: 0,
         left: 0,
         transform: [{ rotate: "270deg" }],
     },
 
-    BottonRight: {
+    bottomRight: {
         bottom: 0,
         right: 0,
         transform: [{ rotate: "180deg" }],
-    }
-})
+    },
+});
